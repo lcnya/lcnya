@@ -1,2 +1,2 @@
 <h6><a href="https://skyplead.xyz">NYA</a></h6>
-<img width="735" height="650" alt="betweendreamsandreality" src="betweendreamsandreality.jpg" />
+<img width="535" height="475" alt="betweendreamsandreality" src="betweendreamsandreality.jpg" />
